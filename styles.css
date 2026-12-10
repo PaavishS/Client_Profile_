@@ -1,0 +1,60 @@
+body {
+font-family: 'Poppins', sans-serif;
+background-color: #FCEEF5;
+color: #333333;
+margin: 0;
+text-align: center;
+}
+
+header {
+background-color: #D98CB3;
+color: white;
+padding: 30px;
+}
+
+h1 {
+font-size: 35px;
+}
+
+section {
+background-color: #FFFFFF;
+margin: 25px;
+padding: 25px;
+border-radius: 12px;
+}
+
+.about img {
+width: 180px;
+height: 180px;
+border-radius: 50%;
+object-fit: cover;
+}
+
+.about {
+color: #7A4261;
+}
+
+.hobbies {
+color: #7A4261;
+}
+
+ul {
+display: inline-block;
+text-align: left;
+}
+
+.websites a {
+color: #B84D83;
+margin: 10px;
+text-decoration: none;
+}
+
+.websites a:hover {
+text-decoration: underline;
+}
+
+footer {
+background-color: #D98CB3;
+color: white;
+padding: 15px;
+}
