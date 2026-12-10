@@ -1,60 +1,52 @@
 body {
-font-family: 'Poppins', sans-serif;
-background-color: #FCEEF5;
-color: #333333;
-margin: 0;
+background-color: pink;
+color: black;
+font-family: Arial;
 text-align: center;
 }
 
 header {
-background-color: #D98CB3;
+background-color: hotpink;
 color: white;
-padding: 30px;
+padding: 20px;
 }
 
 h1 {
 font-size: 35px;
 }
 
+h2 {
+color: deeppink;
+}
+
 section {
-background-color: #FFFFFF;
-margin: 25px;
-padding: 25px;
-border-radius: 12px;
+background-color: white;
+margin: 20px;
+padding: 20px;
 }
 
-.about img {
-width: 180px;
-height: 180px;
-border-radius: 50%;
-object-fit: cover;
+.profile-picture {
+margin: 20px;
 }
 
-.about {
-color: #7A4261;
+.profile-picture img {
+width: 200px;
+height: 200px;
+border-radius: 100px;
 }
 
-.hobbies {
-color: #7A4261;
-}
-
-ul {
-display: inline-block;
+.hobbies ul {
 text-align: left;
 }
 
 .websites a {
-color: #B84D83;
+color: deeppink;
 margin: 10px;
-text-decoration: none;
-}
-
-.websites a:hover {
-text-decoration: underline;
 }
 
 footer {
-background-color: #D98CB3;
+background-color: hotpink;
 color: white;
-padding: 15px;
+padding: 10px;
+}
 }
